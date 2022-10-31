@@ -1,1 +1,1 @@
-![Italic and bold](https://media.discordapp.net/attachments/771846827011866648/1036568523935322192/unknown.png)
+![](https://media.discordapp.net/attachments/771846827011866648/1036569934647537674/unknown.png?width=534&height=670)
