@@ -13,3 +13,11 @@
 * ### [Paragraphs](https://github.com/ChimpChonk/tec_studieteknik/wiki/Paragraphs)  
 ### [My board](https://github.com/ChimpChonk/tec_studieteknik/projects?query=is%3Aopen)
 
+### Softwareudviklingsmodeller
+* ### [Vandfaldsmodel](https://github.com/ChimpChonk/tec_studieteknik/wiki/Vandfaldsmodel)
+* ### [V-model](https://github.com/ChimpChonk/tec_studieteknik/wiki/V-model)
+* ### [Agil model](https://github.com/ChimpChonk/tec_studieteknik/wiki/Agil-model)
+
+### User story for søgemaskinen for H3 forløb.
+* ### [User Story](https://github.com/ChimpChonk/tec_studieteknik/wiki/User-Sotry)
+
