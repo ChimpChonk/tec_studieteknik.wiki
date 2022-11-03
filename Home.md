@@ -21,3 +21,6 @@
 ### User story for søgemaskinen for H3 forløb.
 * ### [User Story](https://github.com/ChimpChonk/tec_studieteknik/wiki/User-Sotry)
 
+### Design for UI
+* ### [Use case](https://github.com/ChimpChonk/tec_studieteknik/wiki/Use-case)
+* ### [
