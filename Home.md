@@ -23,4 +23,5 @@
 
 ### Design for UI
 * ### [Use case](https://github.com/ChimpChonk/tec_studieteknik/wiki/Use-case)
-* ### [
+* ### [Wireframe](https://github.com/ChimpChonk/tec_studieteknik/wiki/Wireframe)
+* ### [Mockup](https://github.com/ChimpChonk/tec_studieteknik/wiki/Mockup)
